@@ -35,7 +35,6 @@ El servidor se inicia en `http://localhost:3000`.
 curl -i http://localhost:3000/
 curl -i http://localhost:3000/hora
 curl -i http://localhost:3000/fecha-completa
-curl -i http://localhost:3000/ruta-que-no-existe
 ```
 
 **Notas**
