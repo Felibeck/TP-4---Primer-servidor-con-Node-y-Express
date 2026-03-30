@@ -1,0 +1,25 @@
+{
+  "name": "tp-4---primer-servidor-con-node-y-express",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Felibeck/TP-4---Primer-servidor-con-Node-y-Express#readme",
+  "bugs": {
+    "url": "https://github.com/Felibeck/TP-4---Primer-servidor-con-Node-y-Express/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Felibeck/TP-4---Primer-servidor-con-Node-y-Express.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
